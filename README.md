@@ -164,18 +164,6 @@ The design was compiled and simulated, and the functionality was verified using 
 ### Output
 ![2:1 MUX and 1:2 DEMUX Waveform](output_waveform.png)
 
-**Simulation Terminal Output:**
-```text
-Time=0 S=0 A=0 B=0 Y=0 | D=0 Y0=0 Y1=0
-Time=10 S=0 A=0 B=1 Y=0 | D=1 Y0=1 Y1=0
-Time=20 S=0 A=1 B=0 Y=1 | D=1 Y0=1 Y1=0
-Time=30 S=0 A=1 B=1 Y=1 | D=0 Y0=0 Y1=0
-Time=40 S=1 A=0 B=0 Y=0 | D=0 Y0=0 Y1=0
-Time=50 S=1 A=0 B=1 Y=1 | D=1 Y0=0 Y1=1
-Time=60 S=1 A=1 B=0 Y=0 | D=1 Y0=0 Y1=1
-Time=70 S=1 A=1 B=1 Y=1 | D=0 Y0=0 Y1=0
-```
-
 ### Viva-Voce Questions
 - What is a Multiplexer, and why is it called a 'data selector'?
 - What is a Demultiplexer, and how does it differ functionally from a Multiplexer?
